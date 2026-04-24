@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Localstack
+localstack_data/
+
+# AWS
+.aws/
+
+# Certificates
+*.pem
+*.crt
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
